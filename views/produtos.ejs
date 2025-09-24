@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= titulo %></title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1><%= titulo %></h1>
+  <p><%= mensagem %></p>
+
+  <table>
+    <thead>
+      <tr><th>Nome</th><th>Preço</th></tr>
+    </thead>
+    <tbody>
+      <% produtos.forEach(prod => { %>
+        <tr>
+          <td><%= prod.nome %></td>
+          <td>R$ <%= prod.preco %></td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+</body>
+</html>
